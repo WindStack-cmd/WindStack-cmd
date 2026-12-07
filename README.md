@@ -19,7 +19,7 @@
 
 <h3>pratik@github ~ $ ./contributions.sh</h3>
 
-<img src="./assets/contrib-heatmap.svg?v=da26895d5e98" alt="Animated GitHub contribution heatmap" width="860" />
+<img src="./assets/contrib-heatmap.svg?v=dfb7bc0cd7cd" alt="Animated GitHub contribution heatmap" width="860" />
 
 </div>
 
